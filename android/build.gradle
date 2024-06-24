@@ -120,6 +120,7 @@ dependencies {
     // Supporting libraries.
     implementation("io.coil-kt:coil-compose:2.6.0")
     implementation("com.google.zxing:core:3.5.1")
+    implementation("com.patrykandpatrick.vico:compose:2.0.0-alpha.21")
 
     // Tailscale dependencies.
     implementation ':libtailscale@aar'
